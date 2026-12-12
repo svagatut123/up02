@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9d7b6a349d2841e1b73de2b525935302" Name="Diagram1">
+        <EntityTypeShape EntityType="ToyWorldModel.Categories" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Manufacturers" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.OrderItems" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Orders" Width="1.5" PointX="3" PointY="15" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.PickupPoints" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Products" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Roles" Width="1.5" PointX="1.5" PointY="21.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Statuses" Width="1.5" PointX="0.75" PointY="15.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Suppliers" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Units" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ToyWorldModel.Users" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <AssociationConnector Association="ToyWorldModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Products_Manufacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_OrderItems_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_OrderItems_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Orders_PickupPoints" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Orders_Statuses" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Products_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Products_Units" ManuallyRouted="false" />
+        <AssociationConnector Association="ToyWorldModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
