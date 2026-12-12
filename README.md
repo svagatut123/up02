@@ -10,7 +10,7 @@ C#, WPF (.NET Framework 4.8), SQL Server, ADO.NET Entity Data Model (Entity Fram
 - `db/schema.sql` — создание базы `ToyWorld` и загрузка данных. `db/user 1.bak` — полная резервная копия.
 - `images/` — логотип, иконка, заглушка и изображения товаров.
 - `docs/` — ER-диаграмма, блок-схема, диаграмма прецедентов, тестовые сценарии, результаты отладки и резервного копирования.
-- `build/` — собранное приложение для проверки. Его строка подключения указывает на базу `ToyWorld` в `(localdb)\MSSQLLocalDB`. Для другого экземпляра SQL Server измени `data source` в `ToyWorld.exe.config`.
+- `build/` — собранное приложение для проверки. Его строка подключения указывает на базу `ToyWorld` в `ssms sql`. Для другого экземпляра SQL Server измени `data source` в `ToyWorld.exe.config`.
 
 
 ## Учётные записи приложения
